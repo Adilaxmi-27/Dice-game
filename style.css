@@ -1,0 +1,40 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+h1 {
+  color: #222;
+}
+
+.dice-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 20px;
+}
+
+img {
+  width: 120px;
+  transition: transform 0.3s;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #333;
+  color: white;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+.score {
+  font-size: 20px;
+}
